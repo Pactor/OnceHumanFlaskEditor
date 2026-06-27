@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Backups · Once Human SCP Editor{% endblock %}
+{% block content %}
+
+<section class="card">
+    <h2>Backups</h2>
+    <p class="small">A backup is made automatically before every save, delete, or restore.</p>
+
+    {% if backup_files %}
+        {% for file in backup_files %}
+            <div class="match-row">
+                <strong>{{ file.name }}</strong>
+                <form method="post" action="{{ url_for('restore_backup', filename=file.name) }}" onsubmit="return confirm('Restore this backup? Current data will be backed up first.');">
+                    <button type="submit">Restore</button>
+                </form>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No backups yet.</p>
+    {% endif %}
+</section>
+
+{% endblock %}

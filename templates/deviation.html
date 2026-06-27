@@ -1,0 +1,178 @@
+{% extends "base.html" %}
+{% block title %}{{ "New Deviation" if is_new else deviation.name }} · Once Human SCP Editor{% endblock %}
+{% block content %}
+
+<form method="post" action="{{ url_for('save_deviation_route') }}">
+    <input type="hidden" name="original_id" value="{{ deviation.id }}">
+
+    <section class="card">
+        <div class="split-header">
+            <h2>{{ "Add New Deviation" if is_new else "Edit " + deviation.name }}</h2>
+            {% if not is_new %}
+                <a class="button muted" href="{{ url_for('parents', parent=deviation.id) }}">Find Shared Skill Parents</a>
+            {% endif %}
+        </div>
+
+        <div class="grid two">
+            <div>
+                <label>ID</label>
+                <input name="id" value="{{ deviation.id }}" placeholder="Auto-created from name if blank">
+            </div>
+            <div>
+                <label>Name</label>
+                <input name="name" value="{{ deviation.name }}" required>
+            </div>
+        </div>
+
+        <div class="grid three">
+            <div>
+                <label>Type</label>
+                <select name="type">
+                    {% for option in type_options %}
+                        <option value="{{ option }}" {% if deviation.type == option %}selected{% endif %}>{{ option }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div>
+                <label>Damage Type</label>
+                <select name="damageType">
+                    {% for option in damage_type_options %}
+                        <option value="{{ option }}" {% if deviation.damageType == option %}selected{% endif %}>{{ option }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div>
+                <label>Verification</label>
+                <select name="verification">
+                    {% for option in verification_options %}
+                        <option value="{{ option }}" {% if deviation.verification == option %}selected{% endif %}>{{ option }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+        </div>
+
+        <div class="grid two">
+            <div>
+                <label>Aliases, comma separated</label>
+                <input name="aliases" value="{{ deviation.aliases | join(', ') }}">
+            </div>
+            <div>
+                <label>Notes</label>
+                <input name="notes" value="{{ deviation.notes }}">
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Master Skill</h2>
+        <div class="grid two">
+            <div>
+                <label>Name</label>
+                <input name="master_name" value="{{ deviation.masterSkill.name }}">
+            </div>
+            <div>
+                <label>Verification</label>
+                <select name="master_verification">
+                    {% for option in verification_options %}
+                        <option value="{{ option }}" {% if deviation.masterSkill.verification == option %}selected{% endif %}>{{ option }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+        </div>
+
+        <div class="grid two">
+            <div>
+                <label>Psi Energy Cost</label>
+                <input type="number" name="master_psiEnergyCost" value="{{ deviation.masterSkill.psiEnergyCost if deviation.masterSkill.psiEnergyCost is not none else '' }}">
+            </div>
+            <div>
+                <label>Cooldown Seconds</label>
+                <input type="number" step="any" name="master_cooldownSeconds" value="{{ deviation.masterSkill.cooldownSeconds if deviation.masterSkill.cooldownSeconds is not none else '' }}">
+            </div>
+        </div>
+
+        <label>Description</label>
+        <textarea name="master_description">{{ deviation.masterSkill.description }}</textarea>
+    </section>
+
+    <section class="card">
+        <h2>Talent</h2>
+        <div class="grid two">
+            <div>
+                <label>Name</label>
+                <input name="talent_name" value="{{ deviation.talent.name }}">
+            </div>
+            <div>
+                <label>Verification</label>
+                <select name="talent_verification">
+                    {% for option in verification_options %}
+                        <option value="{{ option }}" {% if deviation.talent.verification == option %}selected{% endif %}>{{ option }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+        </div>
+
+        <label>Description</label>
+        <textarea name="talent_description">{{ deviation.talent.description }}</textarea>
+    </section>
+
+    <section class="card">
+        <h2>Skills</h2>
+        <p class="small">To remove a skill, clear both the name and description, then save. There are three blank rows at the bottom for adding new skills.</p>
+
+        {% set skill_rows = deviation.skills + [
+            {"name": "", "maxLevel": 3, "cooldownSeconds": none, "description": "", "verification": "needs_research"},
+            {"name": "", "maxLevel": 3, "cooldownSeconds": none, "description": "", "verification": "needs_research"},
+            {"name": "", "maxLevel": 3, "cooldownSeconds": none, "description": "", "verification": "needs_research"}
+        ] %}
+
+        {% for skill in skill_rows %}
+            <div class="skill-card">
+                <div class="grid two">
+                    <div>
+                        <label>Skill Name</label>
+                        <input name="skill_name" value="{{ skill.name }}">
+                    </div>
+                    <div>
+                        <label>Verification</label>
+                        <select name="skill_verification">
+                            {% for option in verification_options %}
+                                <option value="{{ option }}" {% if skill.verification == option %}selected{% endif %}>{{ option }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid two">
+                    <div>
+                        <label>Max Level</label>
+                        <input type="number" name="skill_maxLevel" value="{{ skill.maxLevel if skill.maxLevel is not none else '' }}">
+                    </div>
+                    <div>
+                        <label>Cooldown Seconds</label>
+                        <input type="number" step="any" name="skill_cooldownSeconds" value="{{ skill.cooldownSeconds if skill.cooldownSeconds is not none else '' }}">
+                    </div>
+                </div>
+
+                <label>Description</label>
+                <textarea name="skill_description">{{ skill.description }}</textarea>
+            </div>
+        {% endfor %}
+    </section>
+
+    <section class="card action-row">
+        <button type="submit">Save Deviation</button>
+        <a class="button muted" href="{{ url_for('index') }}">Cancel</a>
+    </section>
+</form>
+
+{% if not is_new %}
+    <section class="card">
+        <h2>Danger Zone</h2>
+        <form method="post" action="{{ url_for('delete_deviation', deviation_id=deviation.id) }}" onsubmit="return confirm('Delete this deviation?');">
+            <button class="danger" type="submit">Delete {{ deviation.name }}</button>
+        </form>
+    </section>
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+{% block title %}Dashboard · Once Human SCP Editor{% endblock %}
+{% block content %}
+
+<section class="grid four">
+    <div class="card stat">
+        <span>Total Deviations</span>
+        <strong>{{ stats.deviation_count }}</strong>
+    </div>
+    <div class="card stat">
+        <span>Unique Skills</span>
+        <strong>{{ stats.skill_count }}</strong>
+    </div>
+    <div class="card stat">
+        <span>Researched</span>
+        <strong>{{ stats.verification_counts.get("researched", 0) }}</strong>
+    </div>
+    <div class="card stat">
+        <span>Needs Research</span>
+        <strong>{{ stats.verification_counts.get("needs_research", 0) }}</strong>
+    </div>
+</section>
+
+<section class="card">
+    <div class="split-header">
+        <h2>Deviation Search</h2>
+        <a class="button" href="{{ url_for('new_deviation') }}">+ New Deviation</a>
+    </div>
+
+    <form class="filter-grid" method="get">
+        <div>
+            <label>Search</label>
+            <input name="q" value="{{ q }}" placeholder="Name, ID, notes, or skill">
+        </div>
+        <div>
+            <label>Type</label>
+            <select name="type">
+                <option value="">Any</option>
+                {% for option in type_options %}
+                    <option value="{{ option }}" {% if option == dev_type %}selected{% endif %}>{{ option }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div>
+            <label>Damage Type</label>
+            <select name="damageType">
+                <option value="">Any</option>
+                {% for option in damage_type_options %}
+                    <option value="{{ option }}" {% if option == damage_type %}selected{% endif %}>{{ option }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div>
+            <label>Verification</label>
+            <select name="verification">
+                <option value="">Any</option>
+                {% for option in verification_options %}
+                    <option value="{{ option }}" {% if option == verification %}selected{% endif %}>{{ option }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div>
+            <label>Must Know Skill</label>
+            <input name="mustSkill" value="{{ must_skill }}" placeholder="Healing Aura">
+        </div>
+        <div class="filter-button">
+            <button type="submit">Search</button>
+        </div>
+    </form>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Type</th>
+                    <th>Damage</th>
+                    <th>Verification</th>
+                    <th>Skills</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for dev in deviations %}
+                    <tr>
+                        <td><a href="{{ url_for('edit_deviation', deviation_id=dev.id) }}">{{ dev.name }}</a></td>
+                        <td><span class="badge">{{ dev.type }}</span></td>
+                        <td><span class="badge">{{ dev.damageType }}</span></td>
+                        <td><span class="badge">{{ dev.verification }}</span></td>
+                        <td class="small">{{ dev.skills | map(attribute="name") | join(", ") }}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section class="grid two">
+    <div class="card">
+        <h2>Most Common Skills</h2>
+        {% for skill in stats.common_skills %}
+            <div class="list-row">
+                <strong>{{ skill.name }}</strong>
+                <span>{{ skill.deviations | length }} deviations</span>
+            </div>
+        {% endfor %}
+    </div>
+
+    <div class="card">
+        <h2>Rare Skills</h2>
+        {% for skill in stats.rare_skills %}
+            <div class="list-row">
+                <strong>{{ skill.name }}</strong>
+                <span>{{ skill.deviations | length }} deviations</span>
+            </div>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="card">
+    <h2>Research Dashboard</h2>
+    <div class="grid three">
+        <div>
+            <h3>Missing Master Skill Name</h3>
+            <p class="big-number">{{ stats.missing.missing_master_skill_name | length }}</p>
+        </div>
+        <div>
+            <h3>Missing Talent Name</h3>
+            <p class="big-number">{{ stats.missing.missing_talent_name | length }}</p>
+        </div>
+        <div>
+            <h3>Missing Skill Descriptions</h3>
+            <p class="big-number">{{ stats.missing.missing_skill_descriptions | length }}</p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

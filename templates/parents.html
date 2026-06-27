@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Parent Match · Once Human SCP Editor{% endblock %}
+{% block content %}
+
+<section class="card">
+    <h2>Parent Skill Match</h2>
+    <p class="small">Pick one deviation. The app finds every other deviation with one or more matching learnable skills.</p>
+
+    <form method="get" class="filter-grid compact">
+        <div>
+            <label>Parent Deviation</label>
+            <select name="parent">
+                <option value="">Choose parent...</option>
+                {% for dev in deviations %}
+                    <option value="{{ dev.id }}" {% if parent and parent.id == dev.id %}selected{% endif %}>{{ dev.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="filter-button">
+            <button type="submit">Find Matches</button>
+        </div>
+    </form>
+</section>
+
+{% if parent %}
+    <section class="card">
+        <h2>Parent: {{ parent.name }}</h2>
+        <div class="chip-list">
+            {% for skill in parent.skills %}
+                {% if skill.name %}
+                    <span class="chip">{{ skill.name }}</span>
+                {% endif %}
+            {% endfor %}
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>{{ matches | length }} Matches</h2>
+        {% for row in matches %}
+            <div class="match-row">
+                <div>
+                    <strong><a href="{{ url_for('edit_deviation', deviation_id=row.deviation.id) }}">{{ row.deviation.name }}</a></strong>
+                    <span class="badge">{{ row.count }} shared</span>
+                    <span class="badge">{{ row.deviation.type }}</span>
+                    <span class="badge">{{ row.deviation.damageType }}</span>
+                </div>
+                <p class="small">{{ row.shared | join(", ") }}</p>
+            </div>
+        {% endfor %}
+    </section>
+{% endif %}
+
+{% endblock %}

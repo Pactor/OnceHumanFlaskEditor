@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}Dual Parents · Once Human SCP Editor{% endblock %}
+{% block content %}
+
+<section class="card">
+    <h2>Dual Parent Comparison</h2>
+    <p class="small">Pick two parents to see shared skills and combined possible skill pool.</p>
+
+    <form method="get" class="grid two">
+        <div>
+            <label>Parent 1</label>
+            <select name="parent1">
+                <option value="">Choose parent...</option>
+                {% for dev in deviations %}
+                    <option value="{{ dev.id }}" {% if parent1 and parent1.id == dev.id %}selected{% endif %}>{{ dev.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div>
+            <label>Parent 2</label>
+            <select name="parent2">
+                <option value="">Choose parent...</option>
+                {% for dev in deviations %}
+                    <option value="{{ dev.id }}" {% if parent2 and parent2.id == dev.id %}selected{% endif %}>{{ dev.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div>
+            <button type="submit">Compare Parents</button>
+        </div>
+    </form>
+</section>
+
+{% if parent1 and parent2 %}
+    <section class="grid two">
+        <div class="card">
+            <h2>Shared Skills</h2>
+            {% if shared %}
+                <div class="chip-list">
+                    {% for skill in shared %}
+                        <span class="chip strong">{{ skill }}</span>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <p class="small">No shared skills.</p>
+            {% endif %}
+        </div>
+
+        <div class="card">
+            <h2>Combined Skill Pool</h2>
+            <div class="chip-list">
+                {% for skill in combined %}
+                    <span class="chip">{{ skill }}</span>
+                {% endfor %}
+            </div>
+        </div>
+    </section>
+{% endif %}
+
+{% endblock %}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}Once Human SCP Editor{% endblock %}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="app-header">
+    <div>
+        <h1>Once Human SCP Editor</h1>
+        <p>{{ data.game }} · {{ data.scenario }} · Updated {{ data.lastUpdated }}</p>
+    </div>
+    <nav>
+        <a href="{{ url_for('index') }}">Dashboard</a>
+        <a href="{{ url_for('skills') }}">Skills</a>
+        <a href="{{ url_for('parents') }}">Parent Match</a>
+        <a href="{{ url_for('dual_parents') }}">Dual Parents</a>
+        <a href="{{ url_for('backups') }}">Backups</a>
+        <a href="{{ url_for('download_json') }}">JSON</a>
+        <a href="{{ url_for('download_csv') }}">CSV</a>
+    </nav>
+</header>
+
+<main class="container">
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            <div class="flash">
+                {% for message in messages %}
+                    <div>{{ message }}</div>
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+    {% block content %}{% endblock %}
+</main>
+</body>
+</html>

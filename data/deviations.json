@@ -1,0 +1,2972 @@
+{
+  "version": 2,
+  "game": "Once Human",
+  "scenario": "SCP",
+  "lastUpdated": "2026-06-26",
+  "schemaNotes": "masterSkill = deviation-specific SCP Psi/Technique; talent = passive SCP talent; skills = possible additional techniques. cooldownSeconds is null when not published/found. Updated pass: filled entries from Fandom SCP Techniques sections where available; partial_secondary_source marks summaries without exact SCP technique/talent/skill-pool data.",
+  "deviations": [
+    {
+      "id": "atomic_lighter",
+      "name": "Atomic Lighter",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Atomic Apocalypse",
+        "psiEnergyCost": 350,
+        "cooldownSeconds": null,
+        "description": "Continuously approaches the target, triggering a nuclear explosion after 5s that deals 2,040.3% AoE SP.ATK DMG.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Kindling",
+        "description": "Upon death, increases Attack of all remaining allied Deviations on the battlefield by 150% for 8s.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Flame Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": 0.5,
+          "description": "Launches a fireball, dealing SP.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Flame Impact",
+          "maxLevel": 3,
+          "cooldownSeconds": 8,
+          "description": "Fires a fan-shaped flame, dealing SP.ATK DMG and inflicting Burn for 6s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Incendiary Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires a large fireball that explodes on impact, dealing SP.ATK DMG in an area.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rite of Strength",
+          "maxLevel": 3,
+          "cooldownSeconds": 20,
+          "description": "Sacrifices 10% of current HP to increase P.ATK and SP.ATK DMG for 6s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Deviant Energy Conduit",
+          "maxLevel": 3,
+          "cooldownSeconds": 12,
+          "description": "Selects an allied deviation to restore Psi Energy every 0.6s for 3s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Group Elemental Overload",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Increases nearby allies' SP.ATK DMG for 8s.",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "atomic_snail",
+      "name": "Atomic Snail",
+      "type": "Support",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Quantum Charge",
+        "psiEnergyCost": 300,
+        "cooldownSeconds": null,
+        "description": "Quickly flies toward allies, restoring 60 Psi Energy to each ally touched, repeating 6 times.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Crazy Snail",
+        "description": "Effect is enhanced by 45% when using Speed Up or Deviant Energy Conduit.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Cryo Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": 0.5,
+          "description": "Fires an ice spike, dealing SP.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Lightning Pierce",
+          "maxLevel": 3,
+          "cooldownSeconds": 12,
+          "description": "Charges forward ignoring collision, dealing SP.ATK DMG to targets in the path.",
+          "verification": "researched"
+        },
+        {
+          "name": "Ice Crystal Ambush",
+          "maxLevel": 3,
+          "cooldownSeconds": 12,
+          "description": "Creates an ice crystal under the target, dealing SP.ATK DMG. After a brief delay, the crystal explodes, dealing SP.ATK DMG and knocking back enemies in range.",
+          "verification": "researched"
+        },
+        {
+          "name": "Speed Up",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "After casting, all general skill cooldowns are reduced by seconds.",
+          "verification": "researched"
+        },
+        {
+          "name": "Deviant Energy Conduit",
+          "maxLevel": 3,
+          "cooldownSeconds": 12,
+          "description": "Selects an allied Deviation to restore Psi Energy every 0.6s for 3s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Elemental Overload",
+          "maxLevel": 3,
+          "cooldownSeconds": 15,
+          "description": "Increases SP.ATK for 8s.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "brave_george",
+      "name": "Brave George",
+      "type": "DPS",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Heroic Burst",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "George channels power into his sword and shield, enlarging the weapon before performing a spinning sweep that strikes all enemies in range. Enemies hit are stunned for 1.5 seconds.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Crowned Power",
+        "description": "Enemies within 5m of george deal 8% less damage. When HP falls below 50%, this increases to 16%.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Savage Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": 0.1,
+          "description": "Performs a melee attack, dealing P.ATK damage.",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Hardens the caster, increasing P.DEF and SP.DEF for 8 seconds.",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Heavy Pressure",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Leaps onto the targets head and slams down, dealing AoE P.ATK DMG and knocking the target back.",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Resist Death",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Triggers when HP is low, recovering lost HP.",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Provoke",
+          "maxLevel": 3,
+          "cooldownSeconds": 15,
+          "description": "Taunts enemies within 12m, increasing the caster's P.DEF and SP.DEF for 3s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Energy Reflection",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Enter a 2-second charge-up state. When it ends, unleash a shockwave that deals Physical DMG to nearby enemies. Taking damage while charging increases the shockwave's damage.",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "butterflys_emissary",
+      "name": "Butterfly's Emissary",
+      "type": "DPS",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Mitsuko Storm",
+        "psiEnergyCost": 300,
+        "cooldownSeconds": null,
+        "description": "Releases 6 butterflies, each dealing 248.9% P.ATK DMG to enemies.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Evasive Stance",
+        "description": "20% chance to gain a stack of Evasion Stance lasting 12s when taking DMG, up to 3 stacks.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Savage Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Penetrating Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Resonant Skybound",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Cyclone",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Physical Enhancement",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Dodge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "buzzy_bee",
+      "name": "Buzzy Bee",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Flower Thief",
+        "psiEnergyCost": 350,
+        "cooldownSeconds": null,
+        "description": "Selects an enemy target, steals 60% of their Psi Energy, and restores 40% Psi Energy to an ally.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Bounty Harvest",
+        "description": "After 5 skill casts, recovers 10% Psi Energy.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires an energy orb, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Healing Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires healing energy, healing allies for a percentage of the caster's Attack.",
+          "verification": "researched"
+        },
+        {
+          "name": "Healing",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Heals the ally with the lowest HP percentage, restoring HP based on the caster's Attack every 0.5s for 5s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rapid Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Restores Psi Energy.",
+          "verification": "researched"
+        },
+        {
+          "name": "Cyclone",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Generates a mini tornado that moves toward enemies, dealing P.ATK DMG every 0.5s for 10s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Healing Aura",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Activates a healing aura with a 6m radius, restoring a percentage of Max HP per second.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "by_the_wind",
+      "name": "By-the-Wind",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Wind Wall",
+        "psiEnergyCost": 300,
+        "cooldownSeconds": null,
+        "description": "Creates three wind walls that push enemies away and block incoming bullets for 8s.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Turbulence",
+        "description": "10% chance to knock enemies into the air when dealing damage.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Psi Ray",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Cyclone",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Penetrating Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Heavy Pressure",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Group Physical Enhancement",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "chefosaurus_rex",
+      "name": "Chefosaurus Rex",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Hell's Kitchen",
+        "psiEnergyCost": 450,
+        "cooldownSeconds": null,
+        "description": "Creates a homing flame tornado that deals 90.8% SP.ATK DMG every 0.5s while inflicting Burn, lasting 13s. Burn deals 85.3% SP.ATK DMG per second.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Field Cooking",
+        "description": "Upon killing a target, spawns a giant hamburger. Allies touching it restore 12.3% of Max HP to all allies within 5m.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Flame Jet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Sprays flames forward, dealing SP.ATK DMG to enemies in the path every 0.5s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Incendiary Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires a large fireball that explodes on impact, dealing SP.ATK DMG in an area.",
+          "verification": "researched"
+        },
+        {
+          "name": "Elemental Overload",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Increases SP.ATK DMG for 8s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Meteor",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Summons a meteor at the target location, dealing SP.ATK DMG. Creates a burning zone that deals SP.ATK DMG every 0.5s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Flame Impact",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires a fan-shaped flame, dealing SP.ATK DMG and inflicting Burn for 6s. Burn deals SP.ATK DMG per second.",
+          "verification": "researched"
+        },
+        {
+          "name": "BBQ",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Spews fire toward the target, dealing SP.ATK DMG every 0.5s along the path. Can be used up to 5 times in a row.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "director_fox",
+      "name": "Director Fox",
+      "type": "Territory",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Beast Summon",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Summons all 3 animals and fully restores their HP.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "disco_ball",
+      "name": "Disco Ball",
+      "type": "Support",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Spotlight",
+        "psiEnergyCost": 450,
+        "cooldownSeconds": null,
+        "description": "Applies Spotlight to all nearby allies, keeping them safe from lethal DMG for 11s.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Let's Dance",
+        "description": "Automatically casts a cost-free Healing Link every 10s.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fire an energy orb, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Healing Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires healing energy, healing allies for a percentage of the caster's Attack.",
+          "verification": "researched"
+        },
+        {
+          "name": "Weakspot Sniper",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Aims at the target to deal P.ATK DMG, with a chance to deal additional damage and stun the target for 1s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Resonant Skybound",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Teleports next to the target, dealing P.ATK DMG and knocking them airborne.",
+          "verification": "researched"
+        },
+        {
+          "name": "Deviant Energy Conduit",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Selects an allied Deviation to restore Psi Energy every 0.6s for 3s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Healing Link",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Heals an ally, creating a Healing Link that restores HP based on the caster's Attack every 0.5s, lasting for 2.5s.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "dr_teddy",
+      "name": "Dr. Teddy",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Panacea",
+        "psiEnergyCost": 400,
+        "cooldownSeconds": null,
+        "description": "Transforms into a giant bear, healing surrounding allies every 0.5s for 180% of his Attack, 6 times in total.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Healer's Heart",
+        "description": "When healing other targets, restores 20% of the healing amount to self.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Savage Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Healing Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Rush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Healing",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Rapid Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Healing Aura",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "dreamcatcher",
+      "name": "Dreamcatcher",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Dreamcatcher",
+        "psiEnergyCost": 450,
+        "cooldownSeconds": null,
+        "description": "Deploys a large net at the target location. After 3s, enemies within range take 1672.5% P.ATK DMG and fall asleep for 12s. Taking damage ends the sleeping state.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Dreamless Tonight",
+        "description": "Deviations controlled by the Dreamcatcher receive a 40% DMG Boost for 10s.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Cyclone",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Generates a mini tornado that moves toward enemies, dealing P.ATK DMG every 0.5s for 10s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Resonant Skybound",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Teleports next to the target, dealing P.ATK DMG and knocking them airborne.",
+          "verification": "researched"
+        },
+        {
+          "name": "Mesh Traction",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Entangles a target unit for 2.5s, pulling it toward you and dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Space Twister",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Deals P.ATK DMG per second to enemies within a 6m radius for 5s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Dodge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Grants immunity to the next incoming damage instances.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rapid Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Restores Psi Energy.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "electric_eel",
+      "name": "Electric Eel",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "High Voltage Ring",
+        "psiEnergyCost": 300,
+        "cooldownSeconds": null,
+        "description": "Releases a 20m electric ring, dealing 254.3% SP.ATK DMG to all enemies in its path and restoring 160 Psi Energy to allies.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Electric Feedback",
+        "description": "Gains 0.5 Psi Energy every time damage is dealt.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Electric Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Lightning",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Lightning Pierce",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Electrical Blast",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Rapid Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Elemental Overload",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "elemental_youth",
+      "name": "Elemental Youth",
+      "type": "Tank",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Exact SCP technique/talent/skill pool not found in sources searched.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": "No specific source found."
+    },
+    {
+      "id": "enchanting_void",
+      "name": "Enchanting Void",
+      "type": "DPS",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": "Fandom page only shows non-SCP abilities Midnight Maul and Combat Assist, no SCP Techniques section data found."
+    },
+    {
+      "id": "extradimensional_cat",
+      "name": "Extradimensional Cat",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Cat Gathering",
+        "psiEnergyCost": 450,
+        "cooldownSeconds": null,
+        "description": "Dispels all negative states from allies and boosts their P.ATK and SP.ATK by 158.7% for 10s.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Cat Virtues",
+        "description": "When the cat buffs allies, restores HP equal to 3% of its own Max HP.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Sweep",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Rush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Heavy Pressure",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Rapid Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Charging Aura",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Kitty Punch",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "festering_gel",
+      "name": "Festering Gel",
+      "type": "Tank",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Gel Shield",
+        "psiEnergyCost": 450,
+        "cooldownSeconds": null,
+        "description": "Encases an ally in Festering Gel, granting a shield equal to 3.3% of their Max HP.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Activate",
+        "description": "Increase the Healing Boost effect by 20%.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Healing Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Healing",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Heavy Pressure",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Healing Aura",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "fetch_a_lot_bunny",
+      "name": "Fetch-A-Lot Bunny",
+      "type": "Tank",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Bunny Crouch",
+        "psiEnergyCost": 300,
+        "cooldownSeconds": null,
+        "description": "Enters a defensive stance, taunting nearby enemies and gaining a shield equal to 1.5% of Max HP. After 5s, deals P.ATK DMG equal to 30% of damage taken to surrounding enemies.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Fairytale Guardian",
+        "description": "Increases P.ATK and P.DEF by 18%.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Savage Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs a melee attack, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Charges at the target, dealing P.ATK DMG and knocking down the target.",
+          "verification": "researched"
+        },
+        {
+          "name": "Healing",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Heals the ally with the lowest HP percentage, restoring HP based on the caster's Attack every 0.5s for 5s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Hardens the caster, increasing P.DEF and SP.DEF for 8s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Provoke",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Taunts enemies within 12m, increasing the caster's P.DEF and SP.DEF for 3s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Resist Death",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Triggers when HP is low, recovering lost HP.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "flame_essence",
+      "name": "Flame Essence",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Blazing Croak",
+        "psiEnergyCost": 350,
+        "cooldownSeconds": null,
+        "description": "Creates an expanding flame storm around the caster that deals 209% SP.ATK DMG to enemies within range and reduces the Elemental Damage of burned units by 20%.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Spring Legs",
+        "description": "After casting the skill 3 times, leaps behind the target, gaining Super Armor during the leap. Enemies hit along the way are burned for 5s, taking 4% SP.ATK DMG per second.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Flame Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Incendiary Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Burn Aura",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Flame Impact",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Self-Recharge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Dodge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "frog_the_leaper",
+      "name": "Frog the Leaper",
+      "type": "Tank",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Clockwork Bounce",
+        "psiEnergyCost": 400,
+        "cooldownSeconds": null,
+        "description": "Winds up surrounding enemies, then leaps into the air. Upon landing, deals 450% P.ATK damage and knocks them down. Consumes all Clockwork stacks, increasing damage by 4% per stack.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Wind Up",
+        "description": "Taking damage adds Clockwork stacks, with a 1s cooldown. Each stack grants 2% DMG Reduction, up to 30 stacks.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Savage Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs a melee attack, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Hardens the caster, increasing P.DEF and SP.DEF for 8s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Whirlwind Slash",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs a melee attack in a wide area, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Heavy Pressure",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Leaps onto the target's head and slams down, dealing AoE P.ATK DMG and knocking the target back.",
+          "verification": "researched"
+        },
+        {
+          "name": "Provoke",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Taunts enemies within 12m, increasing the caster's P.DEF and SP.DEF for 3s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Charges at the target, dealing P.ATK DMG and knocking down the target.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "gingerbread_house",
+      "name": "Gingerbread House",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Happy Thanksgiving",
+        "psiEnergyCost": 360,
+        "cooldownSeconds": null,
+        "description": "Feeds all allies 3 desserts with random buff effects. Buffs from the same dessert can stack.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Limited-time Feeding",
+        "description": "Every 16s, feeds an ally a dessert with a random buff: Graham Cracker restores 2.8% Max HP; Chocolate increases P.DEF and SP.DEF by 81% for 8s; Candy Cane increases P.ATK by 130% for 8s; Lollipop increases SP.ATK by 130% for 8s.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fire an energy orb, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Hardens the caster, increasing P.DEF and SP.DEF for 8s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Cyclone",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Generates a mini tornado that moves toward enemies, dealing P.ATK DMG every 0.5s for 10s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rapid Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Restore Psi Energy.",
+          "verification": "researched"
+        },
+        {
+          "name": "Dodge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Grants immunity to the next incoming damage instances.",
+          "verification": "researched"
+        },
+        {
+          "name": "Sugarcoated Shell",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Throws 2 candy bombs that affect enemies within a 5m radius for 8s. The bombs then explode, dealing Elemental DMG to enemies within the radius.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "growshroom",
+      "name": "Growshroom",
+      "type": "Tank",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Colossal Pressure",
+        "psiEnergyCost": 350,
+        "cooldownSeconds": null,
+        "description": "Transforms into a colossal mushroom and leaps at the target, dealing P.ATK DMG equal to 9.8% of Max HP to nearby enemies and knocking them back.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Divine Grace",
+        "description": "During sunny weather, P.DEF +50%; during rainy weather, SP.DEF +50%.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Savage Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs a melee attack, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Whirlwind Slash",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs a melee attack in a wide area, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Heavy Pressure",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Leaps onto the target's head and slams down, dealing AoE P.ATK DMG and knocking the target back.",
+          "verification": "researched"
+        },
+        {
+          "name": "Provoke",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Taunts enemies within 12m, increasing the caster's P.DEF and SP.DEF for 3s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Shield",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Gains a shield based on Max HP, lasting 8s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Resist Death",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Triggers when HP is low, recovering lost HP.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "grumpy_bulb",
+      "name": "Grumpy Bulb",
+      "type": "Tank",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Chaos Mist",
+        "psiEnergyCost": 500,
+        "cooldownSeconds": null,
+        "description": "Generates dense miasma around the caster, dealing 1089.1% SP.ATK DMG to enemies and disrupting neural activity. All enemy AoE DMG will affect all units.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Budding",
+        "description": "After entering combat, spawns a small bulb randomly within 6m every 5s. Contact with an enemy triggers an explosion that reduces their Elemental and Physical Defense by 8%.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Rush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Wild Shot",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Resist Death",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Space Twister",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "h37",
+      "name": "H37",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Work Broadcast",
+        "psiEnergyCost": 400,
+        "cooldownSeconds": null,
+        "description": "Gains a shield equal to 9.4% of Max HP for 8s, then applies Shield Break to all allies. After 5s, detonates all shields to deal 1,450% SP.ATK DMG to enemies within a 5m radius.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Robot Leader",
+        "description": "Allies shielded by H37 or affected by H37's Shield Break gain 11.1% P.DEF and SP.DEF.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Shield",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Rush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Psi Ray",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Emergency Shield",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "hydronaut_fish",
+      "name": "Hydronaut Fish",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Fishdive",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Charges randomly 10 times while holding a fish, reducing the number of charges by 1 for each enemy hit and knocking them back, dealing SP.ATK DMG equal to 522% Attack and applying Power Surge.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Fishing",
+        "description": "Fires a torpedo when hitting distant enemies. Cooldown: 10s.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Electric Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires an electric orb, dealing SP.ATK DMG, with a chance to inflict Power Surge.",
+          "verification": "researched"
+        },
+        {
+          "name": "Lightning Pierce",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Charges forward ignoring collision, dealing SP.ATK DMG to targets in the path.",
+          "verification": "researched"
+        },
+        {
+          "name": "Electrical Blast",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Randomly throws electric orbs, dealing SP.ATK DMG, and applies 1 stack of Power Surge.",
+          "verification": "researched"
+        },
+        {
+          "name": "Elemental Overload",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Increases SP.ATK for 8s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Self-Recharge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Restores Psi Energy.",
+          "verification": "researched"
+        },
+        {
+          "name": "Torpedo",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires a randomly moving fish that deals SP.ATK DMG based on the caster's Attack and applies Power Surge to enemies on collision.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "ice_pot",
+      "name": "Ice Pot",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Rapid Ice Formation",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Releases a chilling aura, randomly spawning 3 Ice Cubes within range. Shattered Ice Cubes deal SP.ATK DMG equal to 258% Attack and inflict a brief frozen effect on nearby enemies.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Ice Maker",
+        "description": "Every 10s, summons an ice cube near an enemy.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Cryo Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires an ice spike, dealing SP.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Self-Healing",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Heals the caster, restoring HP every 0.5s for 4s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Resist Death",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Triggers when HP is low, recovering lost HP.",
+          "verification": "researched"
+        },
+        {
+          "name": "Ice Crystal Ambush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Creates an ice crystal under the target, dealing SP.ATK DMG. After a brief delay, the crystal explodes, dealing SP.ATK DMG and knocking back enemies in range.",
+          "verification": "researched"
+        },
+        {
+          "name": "Provoke",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Taunts enemies within 12m, increasing the caster's P.DEF and SP.DEF for 3s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Frost Vortex",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Creates a Frost Vortex at the target location, lasting for 5s, dealing SP.ATK DMG per hit to enemies within range.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "invincible_sun",
+      "name": "Invincible Sun",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Falling Starcore",
+        "psiEnergyCost": 500,
+        "cooldownSeconds": null,
+        "description": "Summons 5 discarded stars to crash onto enemies, each dealing 537.5% SP.ATK DMG; also creates a burning area on the ground lasting 8s, dealing 107.5% SP.ATK DMG per second.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Blazing Fury",
+        "description": "For every 30% HP lost, SP.ATK +25.5%.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Flame Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Flame Impact",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Meteor",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Explosive",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Elemental Overload",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Charging Aura",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "lethal_rabbit",
+      "name": "Lethal Rabbit",
+      "type": "DPS",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Curtain Call Etiquette",
+        "psiEnergyCost": 300,
+        "cooldownSeconds": null,
+        "description": "Draws a dagger and teleports behind the target, slitting their throat for 1,353.3% P.ATK DMG and silencing the target for 5s.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Fatal Strike",
+        "description": "After hitting a new target, all attacks will critically hit for the next 10s.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Savage Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Sweep",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Speed Up",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Blink Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Blink",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Blade Declaration",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "logging_beaver",
+      "name": "Logging Beaver",
+      "type": "DPS",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Masterpiece Whirlwind",
+        "psiEnergyCost": 350,
+        "cooldownSeconds": null,
+        "description": "Swings a tree stump 5 times consecutively, each hit dealing P.ATK DMG. Source text appears to show 271.4% P.ATK DMG but contains a spacing/formatting issue.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "True Grit",
+        "description": "When taking damage, 12% chance to automatically trigger a cost-free Whirlwind Slash, dealing 100% P.ATK DMG.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Savage Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs a melee attack, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Sweep",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs a melee attack in an area, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Penetrating Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Charges forward ignoring collision, dealing P.ATK DMG to targets in the path.",
+          "verification": "researched"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Hardens the caster, increasing P.DEF and SP.DEF for 8s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Blink Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Randomly selects a target, teleports to strike them 5 times, each hit dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Beaver Combo",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs a 6-hit combo, each hit dealing P.ATK DMG and knocking back the target.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "lonewolfs_whisper",
+      "name": "Lonewolf's Whisper",
+      "type": "Tank",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Lonewolf's Roar",
+        "psiEnergyCost": 300,
+        "cooldownSeconds": null,
+        "description": "Transforms into an Elite Shadow Wolf, increasing Attack by 130% and gaining a shield equal to 5.6% of Max HP.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Fang of Fear",
+        "description": "20% chance to knock back enemies when dealing damage.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Savage Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Penetrating Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Sweep",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Blink Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Physical Enhancement",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Speed Up",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "masonic_pyramid",
+      "name": "Masonic Pyramid",
+      "type": "Support",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Disassemble",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Summons a Predator beside each ally. When any ally uses a skill, the Predator fires an energy projectile at the enemy locked on by that ally, dealing 279% P.ATK DMG and knocking back the target. Each Predator can fire up to 5 projectiles.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Perception Block",
+        "description": "Every 10s, makes the ally with the lowest HP invisible for 2s, breaking enemy lock-on.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Electric Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Lightning",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Pulse Orb",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Electrical Blast",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Speed Up",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Group Elemental Overload",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "mini_feaster",
+      "name": "Mini Feaster",
+      "type": "DPS",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Distant Revelry",
+        "psiEnergyCost": 450,
+        "cooldownSeconds": null,
+        "description": "Summons a tentacle near each enemy, up to 4, while boosting its own Attack by 120%.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Empathic Touch",
+        "description": "Tentacles inherit Mini Feaster's Attack. Mini Feaster enters Berserk State at low HP.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Speed Up",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Physical Enhancement",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Healing",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Space Twister",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Outer God's Tentacle",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "mini_wonder",
+      "name": "Mini Wonder",
+      "type": "Support",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Blackhole Jet",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "TBA in source.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Gravitas",
+        "description": "TBA in source.",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "mini_yellow_shirt",
+      "name": "Mini Yellow Shirt",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Summons tentacles, enhances summons. Exact SCP technique/talent/skill pool not found in sources searched.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": "KATA/Game8 summary only."
+    },
+    {
+      "id": "mr_wish",
+      "name": "Mr. Wish",
+      "type": "DPS",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Rapid Fire",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Launches a burst at enemies near the crosshair or nearby hostile targets, marking them with The Bull's Eye effect.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": "Fandom page available but has no SCP Techniques section; this is the normal combat ability, not confirmed SCP technique/talent."
+    },
+    {
+      "id": "night_watch_lamp",
+      "name": "Night Watch Lamp",
+      "type": "DPS",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Territory Guard",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Patrols territory and attacks suspicious targets; splits to conjure tiny Gazocchio that dispel shadows. Exact SCP technique/talent/skill pool not found in sources searched.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": "OnceHumanDB summary only."
+    },
+    {
+      "id": "nutcracker",
+      "name": "Nutcracker",
+      "type": "Tank",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Purge Directive",
+        "psiEnergyCost": 400,
+        "cooldownSeconds": null,
+        "description": "Fires wildly, randomly targeting enemies with 10 consecutive shots, each dealing 264% P.ATK DMG.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Tin Soldier Never Dies",
+        "description": "Becomes immune to damage for 2s when receiving a fatal blow. Cooldown: 60s.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Rapid Fire",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires 3 bullets, with a chance to trigger a flash and fire 9 more bullets, each dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Wild Shot",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs 6 consecutive ranged strafes, each dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Weakspot Sniper",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Aims at the target to deal P.ATK DMG, with a chance to deal additional damage and stun the target for 1s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Speed Up",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "After casting, all general skill cooldowns are reduced by seconds.",
+          "verification": "researched"
+        },
+        {
+          "name": "Resist Death",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Triggers when HP is low, recovering lost HP.",
+          "verification": "researched"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Hardens the caster, increasing P.DEF and SP.DEF for 8s.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "orb_lighting",
+      "name": "Orb Lighting",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Charge & Thunder Call",
+        "psiEnergyCost": 450,
+        "cooldownSeconds": null,
+        "description": "Charges itself with electricity, striking each enemy within range every 3s for 291% SP.ATK DMG.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Suppression Aura",
+        "description": "Every 10s, extends the battle skill cooldown of surrounding hostile units by 8.2%.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Electric Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires an electric orb, dealing SP.ATK DMG, with a chance to inflict Power Surge.",
+          "verification": "researched"
+        },
+        {
+          "name": "Lightning",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Calls down lightning at the target location, dealing SP.ATK DMG to enemies in range and applying Power Surge on hit.",
+          "verification": "researched"
+        },
+        {
+          "name": "Resonant Skybound",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Teleports next to the target, dealing P.ATK DMG and knocking them airborne.",
+          "verification": "researched"
+        },
+        {
+          "name": "Elemental Overload",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Increases SP.ATK for 8s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Pulse Orb",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Launches a slow-moving electric orb, dealing SP.ATK DMG to all units in its path.",
+          "verification": "researched"
+        },
+        {
+          "name": "Electrical Blast",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Randomly throws electric orbs, dealing SP.ATK DMG, and applies 1 stack of Power Surge.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [
+        "Orb Lightning"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "paper_doll",
+      "name": "Paper Doll",
+      "type": "Support",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Paper Talisman Protection",
+        "psiEnergyCost": 250,
+        "cooldownSeconds": null,
+        "description": "Dispels all Deviated states from allies and grants Super Armor for 25s.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Heian-kyo",
+        "description": "Every 8s, dispels one ally's Deviated state and increases their Attack by 13%.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Flame Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Flame Impact",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Lightning",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Pulse Orb",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Cryo Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Ice Crystal Ambush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "party_monkey",
+      "name": "Party Monkey",
+      "type": "Support",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Formula: Party Monkey",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Constructs a facility that draws aggro of nearby monsters. Exact SCP technique/talent/skill pool not found in sources searched.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": "Wikily/Game8 identify SCP availability but not SCP technique list."
+    },
+    {
+      "id": "polar_jelly",
+      "name": "Polar Jelly",
+      "type": "Support",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Low-Temperature Smoke",
+        "psiEnergyCost": 450,
+        "cooldownSeconds": null,
+        "description": "Releases freezing mist for 10s, dealing 100.6% SP.ATK DMG over time to enemies within the mist and causing them to lose their target.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Frozen Heart",
+        "description": "Dealing damage has a 20% chance to freeze the target for 0.5s. Cooldown: 5s.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Cryo Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Ice Crystal Ambush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Frost Vortex",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Frost Satellite",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Group Elemental Overload",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Emergency Shield",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "pup_buddy",
+      "name": "Pup Buddy",
+      "type": "Tank",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Featherweight Parade",
+        "psiEnergyCost": 300,
+        "cooldownSeconds": null,
+        "description": "Generates a floating balloon above nearby Deviations, putting them in a floating state for 20s. Floating Deviations cannot attack or move. Destroying the balloon prematurely ends the floating state.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Inflate",
+        "description": "Recovers 0.5% HP every 0.5s while out of combat.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Savage Strike",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs a melee attack, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Charges at the target, dealing P.ATK DMG and knocking down the target.",
+          "verification": "researched"
+        },
+        {
+          "name": "Whirlwind Slash",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs a melee attack in a wide area, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Explosive",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Self-destructs after staying near the target for 5s, dealing AoE SP.ATK DMG. Has a chance to trigger when HP drops below 50%.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rite of Strength",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Sacrifices 10% of current HP to increase P.ATK and SP.ATK DMG for 6s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Super Flammable",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Self-destructs after staying near the target for 5s, dealing AoE SP.ATK DMG. Has a chance to trigger when HP drops below 30%.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "pyro_dino",
+      "name": "Pyro Dino",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Exact SCP technique/talent/skill pool not found in sources searched.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": "No specific source found."
+    },
+    {
+      "id": "rain_man",
+      "name": "Rain Man",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Downpour",
+        "psiEnergyCost": 300,
+        "cooldownSeconds": null,
+        "description": "Summons a raincloud over the target, pouring heavy rain that deals SP.ATK DMG equal to 34% Attack + 1% HP + 0.50% Max HP to all enemies in range every 0.3s.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Rain Shower",
+        "description": "Restores 1.30% Max HP when attacked, with a 10s cooldown.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Cryo Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires an ice spike, dealing SP.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Hardens the caster, increasing P.DEF and SP.DEF for 8s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Frost Vortex",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Creates a Frost Vortex at the target location, lasting for 5s, dealing SP.ATK DMG per hit to enemies within range.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rain Arrow",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires three rain arrows, dealing SP.ATK DMG to all enemy units along the path.",
+          "verification": "researched"
+        },
+        {
+          "name": "Resist Death",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Triggers when HP is low, recovering lost HP.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rainy Peril",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Generates 8 rain arrows nearby to attack target, each consuming current HP to deal SP.ATK DMG.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "rebecca",
+      "name": "Rebecca",
+      "type": "Support",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Beacon Of Hope",
+        "psiEnergyCost": 400,
+        "cooldownSeconds": null,
+        "description": "Teleports to the player to jointly release energy, making all nearby allies except self invincible for 9s.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "shattered_maiden",
+      "name": "Shattered Maiden",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Dissociation",
+        "psiEnergyCost": 400,
+        "cooldownSeconds": null,
+        "description": "Fires a beam forward for 4s, dealing 144% SP.ATK DMG every 0.3s. Targets staying in the beam for 1s are petrified for 8s. Petrified targets take 75% increased P.ATK DMG and 75% less SP.ATK DMG.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Shy",
+        "description": "Every 10s, enters a special state for 10s, becoming immune to control effects and gaining 5% increased Attack.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Psi Ray",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Rite of Strength",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Resist Death",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Mesh Traction",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Rapid Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "snow_globe",
+      "name": "Snow Globe",
+      "type": "Support",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Frozen Snowscape",
+        "psiEnergyCost": 500,
+        "cooldownSeconds": null,
+        "description": "Summons a blizzard around, dealing 160% SP.ATK DMG every 0.5s for 4s and applying a mark. At 3 marks, the target is frozen for 5s.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Snowscape",
+        "description": "During snowy weather, SP.ATK +100.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Cryo Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires an ice spike, dealing SP.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Ice Crystal Ambush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Creates an ice crystal under the target, dealing SP.ATK DMG. After a brief delay, the crystal explodes, dealing SP.ATK DMG and knocking back enemies in range.",
+          "verification": "researched"
+        },
+        {
+          "name": "Lightning Pierce",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Charges forward ignoring collision, dealing SP.ATK DMG to targets in the path.",
+          "verification": "researched"
+        },
+        {
+          "name": "Rapid Charge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Restores Psi Energy.",
+          "verification": "researched"
+        },
+        {
+          "name": "Elemental Overload",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Increases SP.ATK for 8s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Frost Satellite",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Summons five ice crystal turrets that fire after 3s, dealing SP.ATK DMG.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "snowsprite",
+      "name": "Snowsprite",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Exact SCP technique/talent/skill pool not found in sources searched.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": "Fandom Deviation page shows TBA for SCP."
+    },
+    {
+      "id": "soul_summoner",
+      "name": "Soul Summoner",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Phantom Firebird",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Calls forth a phantom firebird that deals massive damage to enemies. Exact SCP technique/talent/skill pool not found in sources searched.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": "Official/Game8 describe new deviation but not SCP technique list."
+    },
+    {
+      "id": "space_turner",
+      "name": "Space Turner",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Chaotic Space",
+        "psiEnergyCost": 450,
+        "cooldownSeconds": null,
+        "description": "Generates a continuous spatial collapse, teleporting random distant enemies nearby and dealing 763% P.ATK DMG each time.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Relaxation",
+        "description": "Increases P.DEF and SP.DEF by 15% when enemies are nearby; increases P.ATK by 30% when no enemies are present.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires an energy orb, dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Psi Ray",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Emits a beam toward the target, dealing P.ATK DMG to enemies in the path every 0.5s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Resonant Skybound",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Teleports next to the target, dealing P.ATK DMG and knocking them airborne.",
+          "verification": "researched"
+        },
+        {
+          "name": "Mesh Traction",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Entangles a target unit for 2.5s, pulling it toward you and dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Space Twister",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Deals P.ATK DMG per second to enemies within a 6m radius for 5s.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "strange_door",
+      "name": "Strange Door",
+      "type": "Tank",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Rift Door",
+        "psiEnergyCost": 400,
+        "cooldownSeconds": null,
+        "description": "Taunts nearby Deviations, gains a shield equal to 4.4% of Max HP, and launches elemental orbs to retaliate upon being hit, dealing SP.ATK DMG equal to 120% Attack. Retaliations have a minimum interval of 0.5s.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Dimensional Accumulation",
+        "description": "Stores 30% of damage taken as Rift Energy. For every 30% of Max HP stored as Rift Energy, gains one Dimension stack, increasing Elemental DMG by 30% per stack, max 3 stacks.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Pulse Orb",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Chrysalis",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Lightning Pierce",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Pulse Ray",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Provoke",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Void Zone",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "total_annihilation",
+      "name": "Total Annihilation",
+      "type": "DPS",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Invincible dash, stacking crit. Exact SCP technique/talent/skill pool not found in sources searched.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "",
+        "description": "",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": "Game8/KATA summaries only."
+    },
+    {
+      "id": "voodoo_doll",
+      "name": "Voodoo Doll",
+      "type": "Support",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Doom Curse",
+        "psiEnergyCost": 350,
+        "cooldownSeconds": null,
+        "description": "Curses all enemies, applying Heal Block and converting 200% of healing received into DMG for 25s.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Rusty Nail",
+        "description": "Units damaged by the Voodoo Doll are inflicted with Healing Block, nullifying all healing effects for 5s.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Psi Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Mesh Traction",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Speed Up",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Resist Death",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Damage Link",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Corrosion Aura",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "researched",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "whalepup",
+      "name": "Whalepup",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Underwater World",
+        "psiEnergyCost": 400,
+        "cooldownSeconds": null,
+        "description": "Enter the underwater world for 10s. Every 5s, all enemies within a 25m radius are trapped in the water prison, triggering twice in total. The water prison lasts 4s before exploding, dealing 259.5% SP.ATK DMG.",
+        "verification": "researched"
+      },
+      "talent": {
+        "name": "Water Prison",
+        "description": "When dealing damage, suspends the target in a water prison for 3s. Can only trigger once on the same target within 10s. When the water prison expires, it explodes, dealing SP.ATK DMG equal to 70% of Attack to target.",
+        "verification": "researched"
+      },
+      "skills": [
+        {
+          "name": "Cryo Bullet",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Shield",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Frost Vortex",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Resist Death",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        },
+        {
+          "name": "Ice Crystal Ambush",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "",
+          "verification": "needs_research"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "zapamander",
+      "name": "Zapamander",
+      "type": "DPS",
+      "damageType": "SPATK",
+      "masterSkill": {
+        "name": "Thunder's Wrath",
+        "psiEnergyCost": null,
+        "cooldownSeconds": null,
+        "description": "Need exact description.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Static Field",
+        "description": "Need exact description.",
+        "verification": "needs_research"
+      },
+      "skills": [],
+      "verification": "needs_research",
+      "aliases": [],
+      "notes": ""
+    },
+    {
+      "id": "zapcam",
+      "name": "ZapCam",
+      "type": "DPS",
+      "damageType": "PATK",
+      "masterSkill": {
+        "name": "Frozen Vision",
+        "psiEnergyCost": 450,
+        "cooldownSeconds": null,
+        "description": "Possesses the player to scan enemies for 5s. After 5s, deals 692% P.ATK DMG to all locked targets. Each lock and DMG instance increases all of the target's skill cooldowns by 3s. Prioritizes locking different enemies.",
+        "verification": "needs_research"
+      },
+      "talent": {
+        "name": "Follow Shot",
+        "description": "Locked target takes 13.3% increased damage.",
+        "verification": "needs_research"
+      },
+      "skills": [
+        {
+          "name": "Rapid Fire",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Fires 3 bullets, with a chance to trigger a flash and fire 9 more bullets, each dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Wild Shot",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Performs 6 consecutive ranged strafes, each dealing P.ATK DMG.",
+          "verification": "researched"
+        },
+        {
+          "name": "Weakspot Sniper",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Aims at the target to deal P.ATK DMG, with a chance to deal additional damage and stun the target for 1s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Dodge",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Grants immunity to the next incoming damage instance.",
+          "verification": "researched"
+        },
+        {
+          "name": "Healing",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Heals the ally with the lowest HP percentage, restoring HP based on the caster's Attack every 0.5s for 5s.",
+          "verification": "researched"
+        },
+        {
+          "name": "Psi Ray",
+          "maxLevel": 3,
+          "cooldownSeconds": null,
+          "description": "Emits a beam toward the target, dealing P.ATK DMG to enemies in the path every 0.5s.",
+          "verification": "researched"
+        }
+      ],
+      "verification": "needs_research",
+      "aliases": [
+        "Snapshot"
+      ],
+      "notes": ""
+    }
+  ]
+}

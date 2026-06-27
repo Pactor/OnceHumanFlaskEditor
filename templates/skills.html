@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Skills · Once Human SCP Editor{% endblock %}
+{% block content %}
+
+<section class="card">
+    <h2>Skill Browser</h2>
+    <form method="get" class="filter-grid compact">
+        <div>
+            <label>Search Skill</label>
+            <input name="q" value="{{ q }}" placeholder="Healing Aura">
+        </div>
+        <div class="filter-button">
+            <button type="submit">Search</button>
+        </div>
+    </form>
+</section>
+
+<section class="card">
+    <h2>{{ skills | length }} Skills</h2>
+
+    {% for skill in skills %}
+        <details class="skill-detail">
+            <summary>
+                <strong>{{ skill.name }}</strong>
+                <span class="badge">{{ skill.deviations | length }} deviations</span>
+            </summary>
+
+            {% if skill.descriptions %}
+                <p class="small"><strong>Most common description:</strong> {{ skill.descriptions.most_common(1)[0][0] }}</p>
+            {% endif %}
+
+            <div class="chip-list">
+                {% for dev in skill.deviations | sort(attribute="name") %}
+                    <a class="chip" href="{{ url_for('edit_deviation', deviation_id=dev.id) }}">{{ dev.name }}</a>
+                {% endfor %}
+            </div>
+        </details>
+    {% endfor %}
+</section>
+
+{% endblock %}
